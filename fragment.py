@@ -8,7 +8,7 @@ class Fragment:
         self.size = random.randint(4, 8)
         self.dx = random.uniform(-4, 4)
         self.dy = random.uniform(-4, 4)
-        self.life = 30  # frames
+        self.life = 30
 
     def update(self):
         self.x += self.dx

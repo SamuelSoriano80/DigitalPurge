@@ -8,7 +8,7 @@ class Bullet:
         self.x = x
         self.y = y
 
-        # Calculate direction vector
+        # Calculate direction
         dx = target_x - x
         dy = target_y - y
         distance = (dx**2 + dy**2) ** 0.5
